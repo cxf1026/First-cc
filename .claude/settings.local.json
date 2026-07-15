@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//d/Cursor/cursorworkspace/**)",
+      "Bash(python -c ' *)",
+      "Bash(pip install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python)",
+      "Read(//c/Users/14460/AppData/Local/Programs/**)",
+      "Bash(where python *)",
+      "Bash(/c/Users/14460/AppData/Local/Microsoft/WindowsApps/python --version)",
+      "Bash(/c/Users/14460/AppData/Local/Microsoft/WindowsApps/python.exe *)",
+      "mcp__ide__executeCode",
+      "Bash(node generate_terms_doc.js)",
+      "Bash(python -c \"import xlrd; print\\('xlrd available'\\)\")",
+      "Bash(python -c \"import openpyxl; print\\('openpyxl available'\\)\")",
+      "Bash(python -c \"import pandas; print\\('pandas available'\\)\")",
+      "Bash(python -m pip install xlrd pandas openpyxl python-docx)",
+      "Bash(python *)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node -e ' *)",
+      "Bash(ls -la ~/.claude/ 2>/dev/null && echo \"---\" && ls -la .claude/ 2>/dev/null || echo \"No .claude/ in project\")",
+      "Read(//c/Users/14460/.claude/**)",
+      "Bash(cat ~/.claude/settings.json 2>/dev/null || echo \"No user settings.json\")"
+    ]
+  }
+}

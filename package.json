@@ -1,0 +1,23 @@
+{
+  "name": "first-cc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "domexception": "^4.0.0",
+    "pdf-parse": "^2.4.5",
+    "pdf-to-img": "^6.2.0",
+    "pdfjs-dist": "^6.1.200",
+    "sharp": "^0.35.3",
+    "tesseract.js": "^7.0.0",
+    "xlsx": "^0.18.5"
+  }
+}

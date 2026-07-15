@@ -1,0 +1,8 @@
+node_modules/
+*.png
+*.jpg
+*.jpeg
+*.traineddata
+ocr_output/
+ov10640_output/
+reports/
